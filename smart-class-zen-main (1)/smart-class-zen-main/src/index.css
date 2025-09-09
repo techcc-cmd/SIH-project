@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Smart Classroom Dashboard Design System 
+All colors MUST be HSL. Premium gradients, animations, and glassmorphism effects.
+*/
+
+@layer base {
+  :root {
+    /* Core Background & Foreground */
+    --background: 220 20% 97%;
+    --foreground: 220 20% 12%;
+
+    /* Card System with Glassmorphism */
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 12%;
+    --card-border: 220 13% 91%;
+
+    /* Popover System */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 12%;
+
+    /* Premium Blue Primary Palette */
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 55%;
+    --primary-light: 217 91% 95%;
+
+    /* Purple Accent System */
+    --accent: 262 83% 58%;
+    --accent-foreground: 0 0% 100%;
+    --accent-hover: 262 83% 53%;
+    --accent-light: 262 83% 95%;
+
+    /* Secondary Neutral Palette */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 20% 12%;
+    --secondary-hover: 220 14% 92%;
+
+    /* Muted System */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    /* Success Green */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 76% 95%;
+
+    /* Warning Amber */
+    --warning: 43 96% 56%;
+    --warning-foreground: 43 96% 10%;
+    --warning-light: 43 96% 95%;
+
+    /* Destructive Red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 84% 95%;
+
+    /* Border & Input System */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 217 91% 60%;
+
+    /* Premium Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(262 83% 58%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220 14% 96%), hsl(220 20% 97%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(262 83% 58%) 50%, hsl(217 91% 70%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100% / 0.8), hsl(220 14% 96% / 0.4));
+
+    /* Glassmorphism Effects */
+    --glass-background: hsl(0 0% 100% / 0.7);
+    --glass-border: hsl(220 13% 91% / 0.2);
+    --glass-shadow: 0 8px 32px hsl(220 20% 12% / 0.1);
+
+    /* Premium Shadows */
+    --shadow-sm: 0 1px 2px hsl(220 20% 12% / 0.05);
+    --shadow-md: 0 4px 6px hsl(220 20% 12% / 0.07), 0 2px 4px hsl(220 20% 12% / 0.06);
+    --shadow-lg: 0 10px 15px hsl(220 20% 12% / 0.1), 0 4px 6px hsl(220 20% 12% / 0.05);
+    --shadow-xl: 0 20px 25px hsl(220 20% 12% / 0.1), 0 8px 10px hsl(220 20% 12% / 0.04);
+
+    /* Animation Variables */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Core Dark Background & Foreground */
+    --background: 220 27% 8%;
+    --foreground: 220 20% 95%;
+
+    /* Dark Card System with Glassmorphism */
+    --card: 220 27% 10%;
+    --card-foreground: 220 20% 95%;
+    --card-border: 220 27% 18%;
+
+    /* Dark Popover System */
+    --popover: 220 27% 10%;
+    --popover-foreground: 220 20% 95%;
+
+    /* Premium Blue Primary Palette (Dark) */
+    --primary: 217 91% 65%;
+    --primary-foreground: 220 27% 8%;
+    --primary-hover: 217 91% 70%;
+    --primary-light: 217 91% 15%;
+
+    /* Purple Accent System (Dark) */
+    --accent: 262 83% 63%;
+    --accent-foreground: 220 27% 8%;
+    --accent-hover: 262 83% 68%;
+    --accent-light: 262 83% 15%;
+
+    /* Secondary Dark Palette */
+    --secondary: 220 27% 15%;
+    --secondary-foreground: 220 20% 95%;
+    --secondary-hover: 220 27% 18%;
+
+    /* Dark Muted System */
+    --muted: 220 27% 15%;
+    --muted-foreground: 220 20% 65%;
+
+    /* Success Green (Dark) */
+    --success: 142 76% 41%;
+    --success-foreground: 220 27% 8%;
+    --success-light: 142 76% 15%;
+
+    /* Warning Amber (Dark) */
+    --warning: 43 96% 61%;
+    --warning-foreground: 220 27% 8%;
+    --warning-light: 43 96% 15%;
+
+    /* Destructive Red (Dark) */
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 220 27% 8%;
+    --destructive-light: 0 84% 15%;
+
+    /* Dark Border & Input System */
+    --border: 220 27% 18%;
+    --input: 220 27% 18%;
+    --ring: 217 91% 65%;
+
+    /* Premium Dark Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 65%), hsl(262 83% 63%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220 27% 15%), hsl(220 27% 12%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 65%) 0%, hsl(262 83% 63%) 50%, hsl(217 91% 75%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(220 27% 12% / 0.8), hsl(220 27% 8% / 0.4));
+
+    /* Dark Glassmorphism Effects */
+    --glass-background: hsl(220 27% 10% / 0.7);
+    --glass-border: hsl(220 27% 18% / 0.2);
+    --glass-shadow: 0 8px 32px hsl(220 27% 4% / 0.3);
+
+    /* Premium Dark Shadows */
+    --shadow-sm: 0 1px 2px hsl(220 27% 4% / 0.15);
+    --shadow-md: 0 4px 6px hsl(220 27% 4% / 0.17), 0 2px 4px hsl(220 27% 4% / 0.16);
+    --shadow-lg: 0 10px 15px hsl(220 27% 4% / 0.2), 0 4px 6px hsl(220 27% 4% / 0.15);
+    --shadow-xl: 0 20px 25px hsl(220 27% 4% / 0.2), 0 8px 10px hsl(220 27% 4% / 0.14);
+
+    /* Sidebar Dark Colors */
+    --sidebar-background: 220 27% 9%;
+    --sidebar-foreground: 220 20% 90%;
+    --sidebar-primary: 217 91% 65%;
+    --sidebar-primary-foreground: 220 27% 8%;
+    --sidebar-accent: 220 27% 15%;
+    --sidebar-accent-foreground: 220 20% 90%;
+    --sidebar-border: 220 27% 18%;
+    --sidebar-ring: 217 91% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Premium Glass Card */
+  .glass-card {
+    @apply backdrop-blur-md border border-opacity-20;
+    background: var(--glass-background);
+    border-color: var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+
+  /* Premium Gradient Backgrounds */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  /* Animated Hover Effects */
+  .hover-lift {
+    @apply transition-all duration-300 ease-out;
+    transition: var(--transition-smooth);
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-1;
+    box-shadow: var(--shadow-xl);
+  }
+
+  /* Premium Focus States */
+  .focus-premium {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background;
+  }
+
+  /* Role Badge Styles */
+  .role-admin {
+    @apply bg-gradient-to-r from-red-500 to-pink-500 text-white;
+  }
+
+  .role-hod {
+    @apply bg-gradient-to-r from-blue-500 to-indigo-500 text-white;
+  }
+
+  .role-tutor {
+    @apply bg-gradient-to-r from-green-500 to-emerald-500 text-white;
+  }
+
+  .role-student {
+    @apply bg-gradient-to-r from-purple-500 to-violet-500 text-white;
+  }
+}
