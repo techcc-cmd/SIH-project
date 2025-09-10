@@ -2,7 +2,6 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/cbd8b319-72ca-4637-901d-92c52631a011
 
 ## How can I edit this code?
 
