@@ -10,7 +10,6 @@ There are several ways of editing your application.
 
 **Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/cbd8b319-72ca-4637-901d-92c52631a011) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
